@@ -1,6 +1,6 @@
 .hero p {color: #53665a; margin: 8px 0 0 0; font-size: 1.05rem;}
 .section-card {
-    background: rgba(255,255,255,.88);
+    background: rgba(255,255,255,.88); padding: 22px;
     border-radius: 18px; border: 1px solid #e6efe7;
     box-shadow: 0 5px 18px rgba(50,80,60,.07);
 }
