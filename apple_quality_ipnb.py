@@ -8,7 +8,7 @@ div[data-testid="stMetric"] {
     background: white; padding: 15px; border-radius: 15px;
     border: 1px solid #e7efe8; box-shadow: 0 4px 14px rgba(50,80,60,.06);
 }
-.stButton > button {
+.stButton > button 
     background: linear-gradient(90deg, #3b9b63, #78bd75);
     color: white; border: 0; border-radius: 12px; padding: .65rem 1.2rem;
     font-weight: 700; transition: .25s;
