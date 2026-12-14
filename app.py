@@ -1,4 +1,6 @@
-
+import streamlit as st
+col1, col2 = st.columns(2)
+with col1:
     withcol1:
         weight = st.number_input("Weight", value=-1.50, step=0.01, format="%.2f")
         sweetness = st.number_input("Sweetness", value=2.30, step=0.01, format="%.2f")
